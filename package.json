@@ -1,0 +1,14 @@
+{
+  "name": "spark-web-competition",
+  "version": "1.0.0",
+  "description": "Spark Web Competition Project",
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm start",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
+
